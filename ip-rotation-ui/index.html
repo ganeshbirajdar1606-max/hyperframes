@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101116">
+    <title>Orbit — IP rotation demo</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Orbit home">
+          <span class="brand-mark" aria-hidden="true">O</span>
+          <span>orbit<span class="brand-period">.</span></span>
+        </a>
+        <div class="topbar-right">
+          <span class="demo-pill"><span class="status-dot"></span> UI DEMO</span>
+          <button class="avatar" type="button" aria-label="Profile">JD</button>
+        </div>
+      </header>
+
+      <section class="intro">
+        <p class="eyebrow">YOUR CONNECTION</p>
+        <h1>A fresh start,<br><span>on your terms.</span></h1>
+        <p class="intro-copy">Preview a simple IP rotation dashboard. This prototype only simulates changes in this page.</p>
+      </section>
+
+      <section class="notice" role="note">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p><strong>Demo mode</strong> — no VPN is connected and your real IP will not change.</p>
+      </section>
+
+      <section class="connection-card" aria-labelledby="connection-title">
+        <div class="card-heading">
+          <div>
+            <p class="eyebrow">CURRENT ROUTE</p>
+            <h2 id="connection-title">Your connection</h2>
+          </div>
+          <span class="connection-state"><span class="status-dot"></span><span id="state-label">Paused</span></span>
+        </div>
+
+        <div class="route-details">
+          <div class="address-block">
+            <span class="detail-label">SIMULATED IP ADDRESS</span>
+            <span class="ip-address" id="ip-address">203.0.113.24</span>
+            <span class="detail-subtext">Example address · not your public IP</span>
+          </div>
+          <div class="location-block">
+            <span class="detail-label">DEMO LOCATION</span>
+            <span class="location-name" id="location-name">Amsterdam, NL</span>
+            <span class="detail-subtext">Demo endpoint</span>
+          </div>
+        </div>
+
+        <div class="rotation-row">
+          <div class="rotation-copy">
+            <span class="detail-label">NEXT DEMO ROTATION</span>
+            <span class="countdown" id="countdown" aria-live="polite">--:--</span>
+          </div>
+          <div class="controls">
+            <button class="button button-secondary" id="rotate-button" type="button">Rotate now</button>
+            <button class="button button-primary" id="toggle-button" type="button">Start rotation</button>
+          </div>
+        </div>
+        <p class="card-footnote">The demo cycles through example locations once per minute while running.</p>
+      </section>
+
+      <section class="how-it-works" aria-label="How the demo works">
+        <div class="how-icon" aria-hidden="true">↻</div>
+        <div>
+          <h2>Simple by design</h2>
+          <p>In a real product, changing your route would require an integration with your VPN provider. This preview keeps everything local and simulated.</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>ORBIT <span class="footer-separator">/</span> CONCEPT PREVIEW</span>
+        <span>Built for a safer, more private internet.</span>
+      </footer>
+    </main>
+  </body>
+</html>
